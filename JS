@@ -1,0 +1,14 @@
+/*
+let arr=[1,2,3,4,5];
+let arr2=[];
+while(length.arr != 0){
+    let i=pop.arr();
+    reverse.arr2()=push (i);
+}
+
+console.log
+
+
+Even and Odd Number
+*/
+let wo
